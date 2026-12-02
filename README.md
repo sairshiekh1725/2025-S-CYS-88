@@ -15,12 +15,6 @@ train, and test.
 | Project owner and author | SAIR ZEESHAN |
 | Programming language | Python |
 | Algorithms | Q-learning |
-| Recommended demonstration | Q-learning |
-| License | MIT |
-
-The original MIT-licensed source code is preserved with its attribution.
-This semester project and its optimized implementation are owned and
-documented by SAIR ZEESHAN.
 
 ## Project Files
 
